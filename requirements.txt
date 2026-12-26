@@ -1,0 +1,10 @@
+PySide6>=6.7
+requests>=2.31
+sounddevice>=0.4.6
+numpy>=1.26
+scipy>=1.11
+faster-whisper>=1.0
+openwakeword>=0.6
+onnxruntime>=1.17
+piper-tts>=1.2
+pyautogui>=0.9.54

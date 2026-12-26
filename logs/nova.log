@@ -1,0 +1,303 @@
+2026-12-26 10:33:42,350 nova.audio INFO Mic: Microphone Array (Intel® Smart  at 44100 Hz
+2026-12-26 10:33:43,714 httpx2 INFO HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-26 10:33:43,965 httpx2 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-12-26 10:33:44,238 httpx2 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/tree/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-26 10:33:44,493 httpx2 INFO HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-26 10:33:44,494 huggingface_hub.utils._http WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-26 10:33:44,530 httpx2 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-base/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/config.json?%2FSystran%2Ffaster-whisper-base%2Fresolve%2Febe41f70d5b6dfa9166e2c581c45c9c0cfc57b66%2Fconfig.json=&etag=%22867cf1a0fece1394e01d55e287ba2f09a577c046%22 "HTTP/1.1 200 OK"
+2026-12-26 10:33:44,538 httpx2 INFO HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-26 10:33:44,577 httpx2 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-base/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/tokenizer.json?%2FSystran%2Ffaster-whisper-base%2Fresolve%2Febe41f70d5b6dfa9166e2c581c45c9c0cfc57b66%2Ftokenizer.json=&etag=%227818adb6de9fa3064d3ff81226fdd675be1f6344%22 "HTTP/1.1 200 OK"
+2026-12-26 10:33:44,589 httpx2 INFO HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-base/resolve/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/vocabulary.txt "HTTP/1.1 307 Temporary Redirect"
+2026-12-26 10:33:44,621 httpx2 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-base/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66/vocabulary.txt?%2FSystran%2Ffaster-whisper-base%2Fresolve%2Febe41f70d5b6dfa9166e2c581c45c9c0cfc57b66%2Fvocabulary.txt=&etag=%22c9074644d9d1205686f16d411564729461324b75%22 "HTTP/1.1 200 OK"
+2026-12-26 10:33:44,632 httpx2 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/xet-read-token/ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66 "HTTP/1.1 200 OK"
+2026-12-26 10:34:12,820 faster_whisper INFO Processing audio with duration 00:04.320
+2026-12-26 10:34:12,862 faster_whisper INFO VAD filter removed 00:00.848 of audio
+2026-12-26 10:34:13,393 nova.audio INFO Heard: That's what makes it a great content writer guys.
+2026-12-26 10:34:39,540 faster_whisper INFO Processing audio with duration 00:03.840
+2026-12-26 10:34:39,547 faster_whisper INFO VAD filter removed 00:01.136 of audio
+2026-12-26 10:34:39,963 nova.audio INFO Heard: I know I can hear me.
+2026-12-26 10:35:04,670 faster_whisper INFO Processing audio with duration 00:04.160
+2026-12-26 10:35:04,688 faster_whisper INFO VAD filter removed 00:00.752 of audio
+2026-12-26 10:35:05,131 nova.audio INFO Heard: Answer my one thing, what is 2 plus 2?
+2026-12-26 10:35:18,303 faster_whisper INFO Processing audio with duration 00:04.800
+2026-12-26 10:35:18,322 faster_whisper INFO VAD filter removed 00:00.944 of audio
+2026-12-26 10:35:18,757 nova.audio INFO Heard: So, how do you work with me?
+2026-12-26 10:35:35,410 faster_whisper INFO Processing audio with duration 00:04.400
+2026-12-26 10:35:35,418 faster_whisper INFO VAD filter removed 00:00.336 of audio
+2026-12-26 10:35:35,845 nova.audio INFO Heard: Could you open YouTube from my room?
+2026-12-26 10:35:56,950 faster_whisper INFO Processing audio with duration 00:08.000
+2026-12-26 10:35:56,962 faster_whisper INFO VAD filter removed 00:00.240 of audio
+2026-12-26 10:35:57,422 nova.audio INFO Heard: So how can I give you my commands with like I just given you like the command to open
+2026-12-26 10:36:17,200 faster_whisper INFO Processing audio with duration 00:02.880
+2026-12-26 10:36:17,205 faster_whisper INFO VAD filter removed 00:00.144 of audio
+2026-12-26 10:36:17,675 nova.audio INFO Heard: Is there any solution for that?
+2026-12-26 10:43:29,788 nova.audio INFO Mic: Microphone Array (Intel® Smart  at 44100 Hz
+2026-12-26 10:43:29,994 httpx2 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-12-26 10:44:04,024 faster_whisper INFO Processing audio with duration 00:08.000
+2026-12-26 10:44:04,071 faster_whisper INFO VAD filter removed 00:02.320 of audio
+2026-12-26 10:44:04,634 nova.audio INFO Heard: Hey Noah, can you open YouTube for my... ...a cronetub?
+2026-12-26 10:44:28,602 faster_whisper INFO Processing audio with duration 00:04.080
+2026-12-26 10:44:28,609 faster_whisper INFO VAD filter removed 00:00.432 of audio
+2026-12-26 10:44:29,065 nova.audio INFO Heard: Hanoa can you open Claud?
+2026-12-26 10:46:46,389 nova.audio INFO Mic: Microphone Array (Intel® Smart  at 44100 Hz
+2026-12-26 10:46:46,625 httpx2 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-12-26 10:46:56,735 faster_whisper INFO Processing audio with duration 00:03.040
+2026-12-26 10:46:56,750 faster_whisper INFO VAD filter removed 00:00.944 of audio
+2026-12-26 10:46:57,228 nova.audio INFO Heard: Hey Noah!
+2026-12-26 10:48:08,099 faster_whisper INFO Processing audio with duration 00:03.920
+2026-12-26 10:48:08,116 faster_whisper INFO VAD filter removed 00:00.880 of audio
+2026-12-26 10:48:08,582 nova.audio INFO Heard: What is 2 plus 2 Nova?
+2026-12-26 10:48:26,596 faster_whisper INFO Processing audio with duration 00:04.240
+2026-12-26 10:48:26,604 faster_whisper INFO VAD filter removed 00:01.360 of audio
+2026-12-26 10:48:27,038 nova.audio INFO Heard: What do you do for me?
+2026-12-26 10:48:55,976 faster_whisper INFO Processing audio with duration 00:03.360
+2026-12-26 10:48:55,982 faster_whisper INFO VAD filter removed 00:00.432 of audio
+2026-12-26 10:48:56,413 nova.audio INFO Heard: So is there any solution for that?
+2026-12-26 10:49:23,057 faster_whisper INFO Processing audio with duration 00:08.000
+2026-12-26 10:49:23,074 faster_whisper INFO VAD filter removed 00:01.200 of audio
+2026-12-26 10:49:23,539 nova.audio INFO Heard: Okay, now go do a research for me about how
+2026-12-26 10:51:05,049 faster_whisper INFO Processing audio with duration 00:07.360
+2026-12-26 10:51:05,084 faster_whisper INFO VAD filter removed 00:00.000 of audio
+2026-12-26 10:51:05,546 nova.audio INFO Heard: Okay, so do you know about nuclear science?
+2026-12-26 10:51:33,555 faster_whisper INFO Processing audio with duration 00:08.000
+2026-12-26 10:51:33,567 faster_whisper INFO VAD filter removed 00:00.016 of audio
+2026-12-26 10:51:33,950 nova.audio INFO Heard: Okay, just same the basics of what was it? Nuclear science.
+2026-12-26 10:52:07,975 faster_whisper INFO Processing audio with duration 00:08.000
+2026-12-26 10:52:07,986 faster_whisper INFO VAD filter removed 00:00.080 of audio
+2026-12-26 10:52:08,375 nova.audio INFO Heard: Okay, so could you explain me about fishing, tuition and explain me with you?
+2026-12-26 10:52:36,305 faster_whisper INFO Processing audio with duration 00:08.000
+2026-12-26 10:52:36,316 faster_whisper INFO VAD filter removed 00:00.528 of audio
+2026-12-26 10:52:36,778 nova.audio INFO Heard: I was asking you a good fish and fusion in nuclear science, so could you explain me about?
+2026-12-26 10:58:21,088 nova.audio INFO Mic: Microphone Array (Intel® Smart  at 44100 Hz
+2026-12-26 10:58:21,293 httpx2 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-12-26 10:58:29,297 faster_whisper INFO Processing audio with duration 00:05.360
+2026-12-26 10:58:29,328 faster_whisper INFO VAD filter removed 00:01.488 of audio
+2026-12-26 10:58:29,859 nova.audio INFO Heard: Hanoa Open Chrome.
+2026-12-26 11:01:04,751 nova.audio INFO Mic: Microphone Array (Intel® Smart  at 44100 Hz
+2026-12-26 11:01:05,029 httpx2 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-12-26 11:01:17,490 faster_whisper INFO Processing audio with duration 00:04.480
+2026-12-26 11:01:17,505 faster_whisper INFO VAD filter removed 00:00.720 of audio
+2026-12-26 11:01:17,915 nova.audio INFO Heard: Nova, open Chrome.
+2026-12-26 11:01:18,740 nova.commands INFO Opened shell:AppsFolder\Chrome
+2026-12-26 11:01:35,362 faster_whisper INFO Processing audio with duration 00:03.920
+2026-12-26 11:01:35,367 faster_whisper INFO VAD filter removed 00:00.496 of audio
+2026-12-26 11:01:35,751 nova.audio INFO Heard: Good your performance. Another task for me.
+2026-12-26 11:01:57,653 faster_whisper INFO Processing audio with duration 00:06.000
+2026-12-26 11:01:57,661 faster_whisper INFO VAD filter removed 00:00.000 of audio
+2026-12-26 11:01:58,029 nova.audio INFO Heard: Could you open YouTube on the Chrome tap? The web.net.
+2026-12-26 11:02:13,911 faster_whisper INFO Processing audio with duration 00:05.760
+2026-12-26 11:02:13,919 faster_whisper INFO VAD filter removed 00:00.624 of audio
+2026-12-26 11:02:14,271 nova.audio INFO Heard: Could you explain me about efficient and fusion?
+2026-12-26 11:02:48,052 faster_whisper INFO Processing audio with duration 00:04.720
+2026-12-26 11:02:48,058 faster_whisper INFO VAD filter removed 00:00.272 of audio
+2026-12-26 11:02:48,441 nova.audio INFO Heard: Code you explain me more about fish and infusion.
+2026-12-26 11:07:05,952 nova.audio INFO Mic: Microphone Array (Intel® Smart  at 44100 Hz
+2026-12-26 11:07:06,163 httpx2 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-base/revision/main "HTTP/1.1 200 OK"
+2026-12-26 11:07:15,298 faster_whisper INFO Processing audio with duration 00:04.960
+2026-12-26 11:07:15,324 faster_whisper INFO VAD filter removed 00:00.464 of audio
+2026-12-26 11:07:15,878 nova.audio INFO Heard: Buff on my research in my Chrome.
+2026-12-26 11:07:44,557 faster_whisper INFO Processing audio with duration 00:06.880
+2026-12-26 11:07:44,568 faster_whisper INFO VAD filter removed 00:02.736 of audio
+2026-12-26 11:07:46,227 nova.audio INFO Heard: Can't read more.
+2026-12-26 11:09:32,133 nova.audio INFO Mic: Microphone Array (Intel® Smart  at 44100 Hz
+2026-12-26 11:09:32,341 httpx2 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small.en/revision/main "HTTP/1.1 200 OK"
+2026-12-26 11:09:32,600 httpx2 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small.en/tree/d1d751a5f8271d482d14ca55d9e2deeebbae577f?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-26 11:09:32,857 httpx2 INFO HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small.en/resolve/d1d751a5f8271d482d14ca55d9e2deeebbae577f/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-26 11:09:32,858 huggingface_hub.utils._http WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-26 11:09:32,889 httpx2 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small.en/d1d751a5f8271d482d14ca55d9e2deeebbae577f/config.json?%2FSystran%2Ffaster-whisper-small.en%2Fresolve%2Fd1d751a5f8271d482d14ca55d9e2deeebbae577f%2Fconfig.json=&etag=%22ced3fd5bbb3e9f7664658065d2d36164712cf1d5%22 "HTTP/1.1 200 OK"
+2026-12-26 11:09:32,920 httpx2 INFO HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small.en/resolve/d1d751a5f8271d482d14ca55d9e2deeebbae577f/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-26 11:09:32,955 httpx2 INFO HTTP Request: HEAD https://huggingface.co/Systran/faster-whisper-small.en/resolve/d1d751a5f8271d482d14ca55d9e2deeebbae577f/vocabulary.txt "HTTP/1.1 307 Temporary Redirect"
+2026-12-26 11:09:32,955 httpx2 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small.en/d1d751a5f8271d482d14ca55d9e2deeebbae577f/tokenizer.json?%2FSystran%2Ffaster-whisper-small.en%2Fresolve%2Fd1d751a5f8271d482d14ca55d9e2deeebbae577f%2Ftokenizer.json=&etag=%2215d7bdf9ba25718ca2504eec6a8f02bc55af0a6a%22 "HTTP/1.1 200 OK"
+2026-12-26 11:09:32,982 httpx2 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small.en/xet-read-token/d1d751a5f8271d482d14ca55d9e2deeebbae577f "HTTP/1.1 200 OK"
+2026-12-26 11:09:32,989 httpx2 INFO HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Systran/faster-whisper-small.en/d1d751a5f8271d482d14ca55d9e2deeebbae577f/vocabulary.txt?%2FSystran%2Ffaster-whisper-small.en%2Fresolve%2Fd1d751a5f8271d482d14ca55d9e2deeebbae577f%2Fvocabulary.txt=&etag=%22ee695b8d3e3c10d488304e04468efec4ca27554a%22 "HTTP/1.1 200 OK"
+2026-12-26 11:10:22,611 faster_whisper INFO Processing audio with duration 00:08.000
+2026-12-26 11:10:22,639 faster_whisper INFO VAD filter removed 00:00.784 of audio
+2026-12-26 11:10:24,079 nova.audio INFO Heard: Nova, can you do a research for me about nuclear fission and fusion techniques?
+2026-12-26 11:11:11,570 faster_whisper INFO Processing audio with duration 00:08.000
+2026-12-26 11:11:11,580 faster_whisper INFO VAD filter removed 00:01.328 of audio
+2026-12-26 11:11:12,823 nova.audio INFO Heard: Nova, can you do a research for me about what are the Amazon basics?
+2026-12-26 11:11:42,120 faster_whisper INFO Processing audio with duration 00:03.760
+2026-12-26 11:11:42,126 faster_whisper INFO VAD filter removed 00:00.208 of audio
+2026-12-26 11:11:43,236 nova.audio INFO Heard: Open Claude from my desktop.
+2026-12-26 11:11:57,819 faster_whisper INFO Processing audio with duration 00:04.560
+2026-12-26 11:11:57,826 faster_whisper INFO VAD filter removed 00:00.528 of audio
+2026-12-26 11:11:59,014 nova.audio INFO Heard: Okay, could you open once human from my desktop?
+2026-12-26 11:12:09,920 faster_whisper INFO Processing audio with duration 00:03.520
+2026-12-26 11:12:09,926 faster_whisper INFO VAD filter removed 00:00.688 of audio
+2026-12-26 11:12:11,073 nova.audio INFO Heard: Open Chrome from my desktop.
+2026-12-26 11:12:19,781 faster_whisper INFO Processing audio with duration 00:02.320
+2026-12-26 11:12:19,785 faster_whisper INFO VAD filter removed 00:00.080 of audio
+2026-12-26 11:12:20,922 nova.audio INFO Heard: Open once human.
+2026-12-26 11:12:20,936 nova.commands INFO Opened shell:AppsFolder\steam://rungameid/2139460
+2026-12-26 11:12:36,631 faster_whisper INFO Processing audio with duration 00:02.080
+2026-12-26 11:12:36,635 faster_whisper INFO VAD filter removed 00:00.112 of audio
+2026-12-26 11:12:37,792 nova.audio INFO Heard: Open cloud.
+2026-12-26 11:12:46,639 faster_whisper INFO Processing audio with duration 00:02.960
+2026-12-26 11:12:46,643 faster_whisper INFO VAD filter removed 00:00.016 of audio
+2026-12-26 11:12:47,763 nova.audio INFO Heard: Open Cloud.
+2026-12-26 11:12:57,540 faster_whisper INFO Processing audio with duration 00:02.720
+2026-12-26 11:12:57,544 faster_whisper INFO VAD filter removed 00:00.176 of audio
+2026-12-26 11:12:58,706 nova.audio INFO Heard: Open Google class.
+2026-12-26 11:12:58,719 nova.commands INFO Opened shell:AppsFolder\Chrome._crx_kjcjfanhihmolck.UserData.Profile1
+2026-12-26 11:13:18,839 faster_whisper INFO Processing audio with duration 00:02.800
+2026-12-26 11:13:18,843 faster_whisper INFO VAD filter removed 00:00.336 of audio
+2026-12-26 11:13:19,977 nova.audio INFO Heard: Open and recycle them.
+2026-12-26 11:13:30,389 faster_whisper INFO Processing audio with duration 00:03.760
+2026-12-26 11:13:30,395 faster_whisper INFO VAD filter removed 00:00.400 of audio
+2026-12-26 11:13:31,504 nova.audio INFO Heard: Open Recycle Bin.
+2026-12-26 11:15:43,451 faster_whisper INFO Processing audio with duration 00:05.520
+2026-12-26 11:15:43,459 faster_whisper INFO VAD filter removed 00:00.000 of audio
+2026-12-26 11:15:44,653 nova.audio INFO Heard: Hey, Nova, open Once Human.
+2026-12-26 11:15:44,664 nova.commands INFO Opened shell:AppsFolder\steam://rungameid/2139460
+2026-12-26 11:16:15,470 faster_whisper INFO Processing audio with duration 00:04.720
+2026-12-26 11:16:15,477 faster_whisper INFO VAD filter removed 00:01.200 of audio
+2026-12-26 11:16:16,631 nova.audio INFO Heard: Nova, open once human.
+2026-12-26 11:16:16,639 nova.commands INFO Opened shell:AppsFolder\steam://rungameid/2139460
+2026-12-26 11:16:27,171 faster_whisper INFO Processing audio with duration 00:03.520
+2026-12-26 11:16:27,176 faster_whisper INFO VAD filter removed 00:00.176 of audio
+2026-12-26 11:16:28,314 nova.audio INFO Heard: OK, now open Chrome.
+2026-12-26 11:16:28,323 nova.commands INFO Opened shell:AppsFolder\Chrome
+2026-12-26 11:16:39,169 faster_whisper INFO Processing audio with duration 00:03.280
+2026-12-26 11:16:39,174 faster_whisper INFO VAD filter removed 00:00.144 of audio
+2026-12-26 11:16:40,341 nova.audio INFO Heard: Open Google Classroom.
+2026-12-26 11:16:40,348 nova.commands INFO Opened shell:AppsFolder\Chrome._crx_kjcjfanhihmolck.UserData.Profile1
+2026-12-26 11:16:49,850 faster_whisper INFO Processing audio with duration 00:02.640
+2026-12-26 11:16:49,854 faster_whisper INFO VAD filter removed 00:00.000 of audio
+2026-12-26 11:16:50,977 nova.audio INFO Heard: Open Personal Brave.
+2026-12-26 11:17:01,500 faster_whisper INFO Processing audio with duration 00:02.800
+2026-12-26 11:17:01,505 faster_whisper INFO VAD filter removed 00:00.176 of audio
+2026-12-26 11:17:02,606 nova.audio INFO Heard: Open my browser.
+2026-12-26 11:17:10,000 faster_whisper INFO Processing audio with duration 00:02.640
+2026-12-26 11:17:10,004 faster_whisper INFO VAD filter removed 00:00.208 of audio
+2026-12-26 11:17:11,096 nova.audio INFO Heard: Open Brave.
+2026-12-26 11:17:11,107 nova.commands INFO Opened shell:AppsFolder\Brave
+2026-12-26 11:17:22,380 faster_whisper INFO Processing audio with duration 00:04.080
+2026-12-26 11:17:22,386 faster_whisper INFO VAD filter removed 00:00.336 of audio
+2026-12-26 11:17:23,604 nova.audio INFO Heard: Do a research on what is AI.
+2026-12-26 11:18:10,961 faster_whisper INFO Processing audio with duration 00:01.840
+2026-12-26 11:18:10,968 faster_whisper INFO VAD filter removed 00:00.048 of audio
+2026-12-26 11:18:12,246 nova.audio INFO Heard: Open it.
+2026-12-26 11:18:20,913 faster_whisper INFO Processing audio with duration 00:02.480
+2026-12-26 11:18:20,926 faster_whisper INFO VAD filter removed 00:00.560 of audio
+2026-12-26 11:18:22,160 nova.audio INFO Heard: Hi VB.
+2026-12-26 11:18:45,791 faster_whisper INFO Processing audio with duration 00:04.960
+2026-12-26 11:18:45,800 faster_whisper INFO VAD filter removed 00:02.416 of audio
+2026-12-26 11:18:47,048 nova.audio INFO Heard: Hello, how are you?
+2026-12-26 11:19:05,076 faster_whisper INFO Processing audio with duration 00:04.320
+2026-12-26 11:19:05,095 faster_whisper INFO VAD filter removed 00:04.320 of audio
+2026-12-26 11:19:13,795 faster_whisper INFO Processing audio with duration 00:02.800
+2026-12-26 11:19:13,806 faster_whisper INFO VAD filter removed 00:01.200 of audio
+2026-12-26 11:19:15,077 nova.audio INFO Heard: Hello.
+2026-12-26 11:19:43,133 faster_whisper INFO Processing audio with duration 00:04.240
+2026-12-26 11:19:43,147 faster_whisper INFO VAD filter removed 00:01.232 of audio
+2026-12-26 11:19:44,459 nova.audio INFO Heard: Can you make a plan for tour?
+2026-12-26 11:20:02,611 faster_whisper INFO Processing audio with duration 00:02.000
+2026-12-26 11:20:02,616 faster_whisper INFO VAD filter removed 00:00.240 of audio
+2026-12-26 11:20:03,866 nova.audio INFO Heard: Let it go.
+2026-12-26 11:20:30,911 faster_whisper INFO Processing audio with duration 00:06.720
+2026-12-26 11:20:30,922 faster_whisper INFO VAD filter removed 00:00.000 of audio
+2026-12-26 11:20:32,324 nova.audio INFO Heard: Could you research on tour places of Ladakh?
+2026-12-26 11:22:01,825 faster_whisper INFO Processing audio with duration 00:06.000
+2026-12-26 11:22:01,852 faster_whisper INFO VAD filter removed 00:00.752 of audio
+2026-12-26 11:22:03,196 nova.audio INFO Heard: Can you explain the Fast Brader Reactor Working Principle?
+2026-12-26 11:22:43,914 faster_whisper INFO Processing audio with duration 00:07.520
+2026-12-26 11:22:43,937 faster_whisper INFO VAD filter removed 00:02.256 of audio
+2026-12-26 11:22:45,279 nova.audio INFO Heard: What is the difference between neutral and fast neutrons?
+2026-12-26 11:23:37,822 faster_whisper INFO Processing audio with duration 00:07.120
+2026-12-26 11:23:37,838 faster_whisper INFO VAD filter removed 00:03.472 of audio
+2026-12-26 11:23:39,223 nova.audio INFO Heard: What is the breeding ratio of Fast-breed Reactive?
+2026-12-26 11:24:19,903 faster_whisper INFO Processing audio with duration 00:05.440
+2026-12-26 11:24:19,922 faster_whisper INFO VAD filter removed 00:03.088 of audio
+2026-12-26 11:24:21,363 nova.audio INFO Heard: Can you make it?
+2026-12-26 11:25:05,864 faster_whisper INFO Processing audio with duration 00:06.560
+2026-12-26 11:25:05,892 faster_whisper INFO VAD filter removed 00:01.712 of audio
+2026-12-26 11:25:07,364 nova.audio INFO Heard: Please open Chrome and browse for gate exam.
+2026-12-26 11:25:18,453 faster_whisper INFO Processing audio with duration 00:01.360
+2026-12-26 11:25:18,463 faster_whisper INFO VAD filter removed 00:00.000 of audio
+2026-12-26 11:25:21,209 nova.audio INFO Heard: Open Chrome. Open VS Code.
+2026-12-26 11:25:33,831 faster_whisper INFO Processing audio with duration 00:02.640
+2026-12-26 11:25:33,837 faster_whisper INFO VAD filter removed 00:00.400 of audio
+2026-12-26 11:25:35,053 nova.audio INFO Heard: Open Chrome.
+2026-12-26 11:25:35,070 nova.commands INFO Opened shell:AppsFolder\Chrome
+2026-12-26 11:25:47,561 faster_whisper INFO Processing audio with duration 00:03.360
+2026-12-26 11:25:47,566 faster_whisper INFO VAD filter removed 00:00.944 of audio
+2026-12-26 11:25:49,020 nova.audio INFO Heard: Search for Gate exam.
+2026-12-26 11:35:18,885 faster_whisper INFO Processing audio with duration 00:05.440
+2026-12-26 11:35:18,912 faster_whisper INFO VAD filter removed 00:03.056 of audio
+2026-12-26 11:35:20,361 nova.audio INFO Heard: Hello?
+2026-12-26 11:35:40,471 faster_whisper INFO Processing audio with duration 00:01.600
+2026-12-26 11:35:40,475 faster_whisper INFO VAD filter removed 00:00.000 of audio
+2026-12-26 11:35:44,472 nova.audio INFO Heard: Open VS Code.
+2026-12-26 11:35:44,491 nova.commands INFO Opened shell:AppsFolder\Microsoft.VisualStudioCode
+2026-12-26 11:36:03,222 faster_whisper INFO Processing audio with duration 00:07.440
+2026-12-26 11:36:03,233 faster_whisper INFO VAD filter removed 00:02.512 of audio
+2026-12-26 11:36:04,540 nova.audio INFO Heard: Can you please suggest me get coaching centers in Chennai?
+2026-12-26 12:29:11,962 nova.audio INFO Mic: Microphone Array (Intel® Smart  at 44100 Hz
+2026-12-26 12:29:14,715 httpx2 INFO HTTP Request: GET https://huggingface.co/api/models/Systran/faster-whisper-small.en/revision/main "HTTP/1.1 200 OK"
+2026-12-26 12:29:16,445 faster_whisper INFO Processing audio with duration 00:02.880
+2026-12-26 12:29:16,608 faster_whisper INFO VAD filter removed 00:00.976 of audio
+2026-12-26 12:29:22,587 faster_whisper INFO Processing audio with duration 00:02.080
+2026-12-26 12:29:22,591 faster_whisper INFO VAD filter removed 00:02.080 of audio
+2026-12-26 12:29:22,609 nova.audio INFO Heard: 
+2026-12-26 12:29:27,386 faster_whisper INFO Processing audio with duration 00:03.760
+2026-12-26 12:29:27,392 faster_whisper INFO VAD filter removed 00:00.112 of audio
+2026-12-26 12:29:33,546 faster_whisper INFO Processing audio with duration 00:01.840
+2026-12-26 12:29:33,550 faster_whisper INFO VAD filter removed 00:00.016 of audio
+2026-12-26 12:29:39,907 faster_whisper INFO Processing audio with duration 00:03.520
+2026-12-26 12:29:39,912 faster_whisper INFO VAD filter removed 00:00.624 of audio
+2026-12-26 12:29:41,291 nova.audio INFO Heard: Nova, how are you doing right now?
+2026-12-26 12:30:06,316 faster_whisper INFO Processing audio with duration 00:06.640
+2026-12-26 12:30:06,328 faster_whisper INFO VAD filter removed 00:01.616 of audio
+2026-12-26 12:30:07,805 nova.audio INFO Heard: I'm doing great, but why are you thinking a lot of...
+2026-12-26 12:30:30,627 faster_whisper INFO Processing audio with duration 00:05.840
+2026-12-26 12:30:30,637 faster_whisper INFO VAD filter removed 00:00.272 of audio
+2026-12-26 12:30:32,089 nova.audio INFO Heard: Ah, I see. Okay, okay.
+2026-12-26 12:30:48,466 faster_whisper INFO Processing audio with duration 00:03.360
+2026-12-26 12:30:48,471 faster_whisper INFO VAD filter removed 00:03.360 of audio
+2026-12-26 12:30:48,472 nova.audio INFO Heard: 
+2026-12-26 12:30:50,786 faster_whisper INFO Processing audio with duration 00:02.320
+2026-12-26 12:30:50,791 faster_whisper INFO VAD filter removed 00:02.320 of audio
+2026-12-26 12:30:54,787 faster_whisper INFO Processing audio with duration 00:03.920
+2026-12-26 12:30:54,793 faster_whisper INFO VAD filter removed 00:01.584 of audio
+2026-12-26 12:31:00,706 faster_whisper INFO Processing audio with duration 00:03.200
+2026-12-26 12:31:00,711 faster_whisper INFO VAD filter removed 00:03.200 of audio
+2026-12-26 12:31:06,707 faster_whisper INFO Processing audio with duration 00:03.520
+2026-12-26 12:31:06,713 faster_whisper INFO VAD filter removed 00:00.144 of audio
+2026-12-26 12:31:08,341 nova.audio INFO Heard: could you open once human?
+2026-12-26 12:31:09,486 nova.commands INFO Opened shell:AppsFolder\steam://rungameid/2139460
+2026-12-26 12:31:13,545 faster_whisper INFO Processing audio with duration 00:01.760
+2026-12-26 12:31:13,548 faster_whisper INFO VAD filter removed 00:00.176 of audio
+2026-12-26 12:31:15,008 nova.audio INFO Heard: Yes.
+2026-12-26 12:31:38,458 faster_whisper INFO Processing audio with duration 00:02.640
+2026-12-26 12:31:38,463 faster_whisper INFO VAD filter removed 00:02.640 of audio
+2026-12-26 12:31:45,338 faster_whisper INFO Processing audio with duration 00:04.640
+2026-12-26 12:31:45,348 faster_whisper INFO VAD filter removed 00:02.736 of audio
+2026-12-26 12:31:51,816 faster_whisper INFO Processing audio with duration 00:03.440
+2026-12-26 12:31:51,822 faster_whisper INFO VAD filter removed 00:00.048 of audio
+2026-12-26 12:31:53,199 nova.audio INFO Heard: open Chrome.
+2026-12-26 12:31:53,214 nova.commands INFO Opened shell:AppsFolder\Chrome
+2026-12-26 12:31:58,738 faster_whisper INFO Processing audio with duration 00:03.120
+2026-12-26 12:31:58,755 faster_whisper INFO VAD filter removed 00:00.304 of audio
+2026-12-26 12:32:00,202 nova.audio INFO Heard: Nova, open once human.
+2026-12-26 12:32:00,215 nova.commands INFO Opened shell:AppsFolder\steam://rungameid/2139460
+2026-12-26 12:32:04,926 faster_whisper INFO Processing audio with duration 00:02.480
+2026-12-26 12:32:04,930 faster_whisper INFO VAD filter removed 00:00.112 of audio
+2026-12-26 12:32:06,276 nova.audio INFO Heard: Nova, open.
+2026-12-26 12:32:20,656 faster_whisper INFO Processing audio with duration 00:03.440
+2026-12-26 12:32:20,662 faster_whisper INFO VAD filter removed 00:00.752 of audio
+2026-12-26 12:32:22,328 nova.audio INFO Heard: Nova, suggest me something.
+2026-12-26 12:32:56,706 faster_whisper INFO Processing audio with duration 00:08.720
+2026-12-26 12:32:56,718 faster_whisper INFO VAD filter removed 00:01.584 of audio
+2026-12-26 12:33:02,935 nova.audio INFO Heard: It's pretty good. It's a classic way. I mean, it's a classic.
+2026-12-26 12:33:24,057 faster_whisper INFO Processing audio with duration 00:05.600
+2026-12-26 12:33:24,067 faster_whisper INFO VAD filter removed 00:00.528 of audio
+2026-12-26 12:33:26,576 nova.audio INFO Heard: And be ready when I stop it, for both easy rest and easy rest.
+2026-12-26 12:33:52,467 faster_whisper INFO Processing audio with duration 00:03.760
+2026-12-26 12:33:52,473 faster_whisper INFO VAD filter removed 00:00.816 of audio
+2026-12-26 12:33:54,228 nova.audio INFO Heard: Don't worry, we'll get it.
+2026-12-26 12:34:18,868 faster_whisper INFO Processing audio with duration 00:07.120
+2026-12-26 12:34:18,878 faster_whisper INFO VAD filter removed 00:00.176 of audio
+2026-12-26 12:34:20,341 nova.audio INFO Heard: Nova, search me for a get exams. Suggest me few things.
+2026-12-26 12:35:29,418 faster_whisper INFO Processing audio with duration 00:02.880
+2026-12-26 12:35:29,432 faster_whisper INFO VAD filter removed 00:00.000 of audio
+2026-12-26 12:35:30,901 nova.audio INFO Heard: take a break.

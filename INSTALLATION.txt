@@ -1,0 +1,58 @@
+NOVA — Windows 11 starter package
+================================
+
+IMPORTANT
+---------
+This ZIP contains the Python starter application and folder structure. It does NOT
+include llama-server.exe, a GGUF language model, Piper voice weights, or a trained
+custom NOVA wake-word model. Those files are large and have separate licences.
+
+1) Extract this folder to C:\NOVA (the extracted folder should contain app.py).
+
+2) Install Python 3.11 64-bit:
+   https://www.python.org/downloads/release/python-3119/
+   Enable the Python launcher during installation.
+
+3) Open PowerShell once and run:
+   cd C:\NOVA
+   py -3.11 -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install --upgrade pip
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+4) Download the Windows x64 CPU release of llama.cpp:
+   https://github.com/ggml-org/llama.cpp/releases
+   Put llama-server.exe in C:\NOVA\llama.cpp\
+
+5) Download a compatible instruct GGUF model (start with a 3B–4B Q4 model)
+   from its publisher and put it in C:\NOVA\models\.
+   Rename it to your-model.gguf OR update config.json to match the actual filename.
+
+6) Download a Piper voice model and its matching .onnx.json config:
+   https://huggingface.co/rhasspy/piper-voices
+   Put them in C:\NOVA\voices\ and update config.json if their names differ.
+   The sample config expects voice.onnx and voice.onnx.json.
+
+7) Custom wake word:
+   openWakeWord's built-in pretrained models do not automatically provide a
+   custom NOVA model. Train/export a compatible custom ONNX wake-word model and
+   place it at C:\NOVA\wakeword\nova.onnx.
+   Until then, clap activation can be tested; wake-word activation will be inactive.
+
+8) Test:
+   .\.venv\Scripts\python.exe app.py
+
+9) Startup:
+   Run install_startup.ps1 as your Windows user (right-click > Run with PowerShell).
+   To remove startup, run uninstall_startup.ps1.
+
+NOTES
+-----
+- First Whisper use downloads its model automatically; this is free but requires
+  internet for the initial download.
+- The app listens locally while running. Use the tray/exit controls or close NOVA
+  to stop it. This starter does not yet provide a polished tray mute control.
+- Clap detection is threshold-based and may need adjustment in config.json.
+- Do not run as Administrator. Do not expose llama.cpp's server beyond 127.0.0.1.
+- Computer-control functions are intentionally limited; never allow arbitrary
+  model-generated commands to execute without explicit confirmation.
+- This is a starter implementation, not a production-certified always-on assistant.

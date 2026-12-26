@@ -1,0 +1,39 @@
+{
+  "assistant_name": "NOVA",
+  "llama": {
+    "executable": "llama.cpp/llama-server.exe",
+    "model": "models/your-model.gguf",
+    "host": "127.0.0.1",
+    "port": 8080,
+    "context_size": 4096,
+    "threads": 6
+  },
+  "voice": {
+    "model": "voices/voice.onnx",
+    "config": "voices/voice.onnx.json"
+  },
+  "wakeword": {
+    "model": "wakeword/nova.onnx",
+    "threshold": 0.65
+  },
+  "audio": {
+    "sample_rate": 16000,
+    "wakeword_chunk_seconds": 1.0,
+    "clap_cooldown_seconds": 2.0,
+    "clap_rms_threshold": 0.18,
+    "command_timeout_seconds": 8
+  },
+  "speech_recognition": {
+    "whisper_model": "small.en",
+    "device": "cpu",
+    "compute_type": "int8"
+  },
+  "startup": {
+    "launch_llama_server": true,
+    "show_orb": true
+  },
+  "memory": {
+    "database": "memory/nova.db",
+    "max_history_messages": 12
+  }
+}

@@ -1,0 +1,1 @@
+Place your downloaded GGUF model here; update config.json if needed.

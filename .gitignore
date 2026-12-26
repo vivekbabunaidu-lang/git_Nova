@@ -1,0 +1,15 @@
+﻿# Large model & data files
+*.onnx
+*.db
+NOVA.zip
+
+# Folders that contain models
+voices/
+wakeword/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
