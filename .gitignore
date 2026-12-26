@@ -13,3 +13,17 @@ __pycache__/
 
 # Virtual environment
 .venv/
+
+# Large AI models
+*.gguf
+*.onnx
+*.pt
+*.pth
+*.safetensors
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+# Local Git backup
+.git-backup/
