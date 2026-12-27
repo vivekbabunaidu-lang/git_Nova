@@ -1,3 +1,4 @@
+import ctypes
 import logging
 import re
 import threading
@@ -83,6 +84,15 @@ def after_name(text):
     return None
 
 
+def hotkey_down():
+    """True while Ctrl+Alt+N is held (Windows only)."""
+    try:
+        state = ctypes.windll.user32.GetAsyncKeyState
+    except AttributeError:
+        return False
+    return all(state(key) & 0x8000 for key in (0x11, 0x12, 0x4E))
+
+
 class AudioListener:
     def __init__(self, base, cfg, brain, commands, orb):
         self.base, self.cfg, self.brain = base, cfg, brain
@@ -94,15 +104,22 @@ class AudioListener:
         self.stop_talking = threading.Event()
         self.follow_up = False
         self.speech = Speech(base, cfg)
+        self.speech.cancelled = self.stop_talking
+        self.speaking = threading.Event()
+        self.worker = None
         self._whisper = None
         self._whisper_lock = threading.Lock()
 
     def start(self):
         threading.Thread(target=self._load_whisper, daemon=True).start()
-        threading.Thread(target=self._loop, daemon=True).start()
+        self.thread = threading.Thread(target=self._loop, daemon=True)
+        self.thread.start()
 
     def stop(self):
+        """Closes playback and the microphone before Python exits, to avoid a native crash."""
         self.stop_event.set()
+        self.stop_talking.set()
+        self.thread.join(timeout=2)
 
     def _load_whisper(self):
         with self._whisper_lock:
@@ -135,6 +152,8 @@ class AudioListener:
 
         recorder, needs_name = None, True
         was_busy = False
+        loud = 0
+        barge_in = audio_cfg.get("barge_in", False)  # only safe with headphones
         skip = 0
         floor = 0.003
         levels = deque(maxlen=50)    # last 4 s, for the noise floor
@@ -146,8 +165,23 @@ class AudioListener:
                             dtype="int16", blocksize=block) as stream:
             while not self.stop_event.is_set():
                 data, _ = stream.read(block)
-                if self.busy.is_set():  # ignore NOVA's own voice
+                if self.busy.is_set() and not recorder:
                     was_busy = True
+                    interrupt = hotkey_down()
+                    if barge_in and self.speaking.is_set():
+                        chunk = to_16k(data, device_rate)
+                        preroll.append(chunk)
+                        loud = loud + 1 if level(chunk) >= max(floor * 4, 0.02) else 0
+                        interrupt = interrupt or loud >= 4  # about a third of a second
+                    if interrupt:
+                        self.stop_talking.set()
+                        recorder, needs_name = recorder_for(floor), False
+                        if barge_in:
+                            for old in preroll:
+                                recorder.add(old)
+                        preroll.clear()
+                        was_busy, loud = False, 0
+                        self.orb.set_status("Listening")
                     continue
                 if was_busy:
                     was_busy, skip = False, 4  # let the speaker's echo die away
@@ -172,8 +206,10 @@ class AudioListener:
                             self.orb.set_status(IDLE)
                             continue
                         self.busy.set()
-                        threading.Thread(target=self._respond, args=(audio, needs_name),
-                                         daemon=True).start()
+                        self.worker = threading.Thread(
+                            target=self._respond, args=(audio, needs_name, self.worker),
+                            daemon=True)
+                        self.worker.start()
                     continue
 
                 rms = level(chunk)
@@ -196,9 +232,17 @@ class AudioListener:
 
     def _say(self, sentence):
         self.orb.set_status("Speaking")
-        self.speech.speak(sentence)
+        self.speaking.set()
+        try:
+            self.speech.speak(sentence)
+        finally:
+            self.speaking.clear()
 
-    def _respond(self, audio, needs_name):
+    def _respond(self, audio, needs_name, previous=None):
+        if previous:
+            previous.join()  # let the interrupted reply finish closing
+        self.busy.set()
+        self.stop_talking.clear()
         try:
             text = self._transcribe(audio)
             if needs_name:
@@ -218,7 +262,6 @@ class AudioListener:
             if plain in END_PHRASES:
                 return
             self.orb.set_status("Thinking")
-            self.stop_talking.clear()
             self._answer(text, plain)
             self.follow_up = not self.stop_talking.is_set()
         except Exception:
@@ -226,7 +269,7 @@ class AudioListener:
             self.orb.set_status("Error - see logs")
         finally:
             self.busy.clear()
-            if not self.follow_up:
+            if not self.follow_up and not self.stop_talking.is_set():
                 self.orb.set_status(IDLE)
 
     def _answer(self, text, plain):
@@ -243,5 +286,9 @@ class AudioListener:
 
     def _speak_all(self, sentences):
         for sentence in sentences:
-            if not self.stop_talking.is_set():
-                self._say(sentence)  # keep reading the stream so the reply is still saved
+            if self.stop_talking.is_set():
+                break
+            self._say(sentence)
+        close = getattr(sentences, "close", None)
+        if close:
+            close()  # stops the model generating the rest

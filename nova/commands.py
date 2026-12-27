@@ -10,6 +10,8 @@ from difflib import SequenceMatcher
 from pathlib import Path
 from urllib.parse import quote_plus
 
+from .skills import Skills
+
 log = logging.getLogger("nova.commands")
 
 SITES = {
@@ -105,12 +107,17 @@ class Commands:
         self.roots += [Path(p) for p in (search_folders or [])]
         self._apps = None
         self.last_topic = None
+        self.skills = Skills()
 
     def handle(self, text):
         """Returns a spoken reply, or None to let the language model answer."""
         t = text.lower().strip(" .!?,")
         t = strip_lead_in(t)
         t = re.sub(r"[ ,]+(for me|please|now|right now)$", "", t)
+
+        reply = self.skills.handle(t)
+        if reply:
+            return reply
 
         if re.fullmatch(r"(what('s| is) the time|what time is it)( now)?", t):
             return "It's " + datetime.now().strftime("%I:%M %p").lstrip("0") + "."
