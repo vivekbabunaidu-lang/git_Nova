@@ -8,7 +8,7 @@
     "context_size": 4096,
     "threads": 6
   },
-  "voice": {
+  "voice": { "effect": "none",
     "model": "voices/voice.onnx",
     "config": "voices/voice.onnx.json"
   },
@@ -16,7 +16,7 @@
     "model": "wakeword/nova.onnx",
     "threshold": 0.65
   },
-  "audio": {
+  "audio": { "barge_in": true, "barge_in": true,
     "sample_rate": 16000,
     "wakeword_chunk_seconds": 1.0,
     "clap_cooldown_seconds": 2.0,
